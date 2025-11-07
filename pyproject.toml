@@ -11,15 +11,13 @@ requires-python = ">=3.8"
 [project.scripts]
 vd-games = "VD_games.scripts.VD_games:main"
 vd-even = "VD_games.scripts.VD_even:run_even_game"
+vd-calc = "VD_games.scripts.VD_calc:run_calc_game"
+vd-gcd = "VD_games.scripts.VD_gcd:run_gcd_game"
 
 [build-system]
-requires = ["setuptools"]
+requires = ["setuptools", "wheel"]
 build-backend = "setuptools.build_meta"
 
-[tool.setuptools]
-packages = ["VD_games", "VD_games.scripts"]
-
-# Или используем автоматическое обнаружение
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["VD_games*"]

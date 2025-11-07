@@ -5,7 +5,10 @@
 def main():
     """Main function."""
     print("Welcome to VD Games!")
-    print("Available games: vd-even")
+    print("Available games:")
+    print("  vd-even - Check if number is even")
+    print("  vd-calc - Calculator game")
+    print("  vd-gcd - Greatest Common Divisor game")
 
 
 if __name__ == "__main__":
