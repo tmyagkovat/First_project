@@ -35,14 +35,14 @@ def run_game(game_description, generate_question, get_correct_answer):
     print(f"Congratulations, {name}!")
 
 
-def generate_gcd_question():
+def generate_question():
     """Генерирует два случайных числа для нахождения НОД."""
     a = random.randint(1, 100)
     b = random.randint(1, 100)
     return f"{a} {b}"
 
 
-def get_gcd_answer(question):
+def get_correct_answer(question):
     """Вычисляет НОД двух чисел."""
     a, b = map(int, question.split())
     return math.gcd(a, b)
@@ -51,7 +51,7 @@ def get_gcd_answer(question):
 def run_gcd_game():
     """Запускает игру 'Наибольший общий делитель'."""
     description = 'Find the greatest common divisor of given numbers.'
-    run_game(description, generate_gcd_question, get_gcd_answer)
+    run_game(description, generate_question, get_correct_answer)
 
 
 if __name__ == "__main__":

@@ -48,7 +48,7 @@ def calculate_expression(expression):
     return None
 
 
-def generate_math_question():
+def generate_question():
     """Генерирует случайное математическое выражение."""
     a = random.randint(1, 50)
     b = random.randint(1, 50)
@@ -56,7 +56,7 @@ def generate_math_question():
     return f"{a} {operation} {b}"
 
 
-def get_math_answer(question):
+def get_correct_answer(question):
     """Возвращает правильный ответ на математический вопрос."""
     return calculate_expression(question)
 
@@ -64,7 +64,7 @@ def get_math_answer(question):
 def run_calc_game():
     """Запускает игру 'Калькулятор'."""
     description = 'What is the result of the expression?'
-    run_game(description, generate_math_question, get_math_answer)
+    run_game(description, generate_question, get_correct_answer)
 
 
 if __name__ == "__main__":

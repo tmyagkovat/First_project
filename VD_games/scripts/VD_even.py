@@ -39,12 +39,12 @@ def is_even(number):
     return number % 2 == 0
 
 
-def generate_even_question():
+def generate_question():
     """Генерирует случайное число."""
     return str(random.randint(1, 100))
 
 
-def get_even_answer(question):
+def get_correct_answer(question):
     """Возвращает ответ 'yes' или 'no' в зависимости от чётности числа."""
     number = int(question)
     return "yes" if is_even(number) else "no"
@@ -53,7 +53,7 @@ def get_even_answer(question):
 def run_even_game():
     """Запускает игру 'Проверка на чётность'."""
     description = 'Answer "yes" if the number is even, otherwise answer "no".'
-    run_game(description, generate_even_question, get_even_answer)
+    run_game(description, generate_question, get_correct_answer)
 
 
 if __name__ == "__main__":
