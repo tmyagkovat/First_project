@@ -3,7 +3,6 @@
 
 
 def main():
-    """Main function."""
     print("Welcome to VD Games!")
     print("Available games:")
     print("  vd-even - Check if number is even")
